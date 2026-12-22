@@ -4,6 +4,16 @@ A small, fast PvP client for Minecraft 1.21.11: HUD, visuals, music and quality 
 
 This page only holds the downloads.
 
+## What is inside
+
+- **HUD:** keystrokes, CPS, ping, armor, potions, counters, minimap and more. Drag every part where you want it.
+- **Fights:** combo counter, hit marker, a recap after each fight, warnings for low health or your last totem.
+- **Your own crosshair:** draw one for normal and one for when you look at a target.
+- **Hitboxes and nametags:** your own colours, lines and animations. Only you see them.
+- **Team and enemy lists:** an outline in your colour, only while you can really see the player.
+- **Visuals and music:** zoom, motion blur, weather, aurora, the song you are playing and optional lyrics.
+- **Profiles:** save your setup and share it as a file.
+
 ## Install
 
 1. Start the official Minecraft launcher once, then close it. You need your own Minecraft account.
@@ -16,6 +26,8 @@ This page only holds the downloads.
 Windows may warn that it does not know the program. It has no paid certificate.
 
 In the game, **Right Shift** opens the menu.
+
+**Without the launcher** (for example in the Modrinth app): put `polarnight-<version>.jar` from the [newest release](https://github.com/mika7744/polar-night/releases/latest) and Fabric API into the mods folder of a Fabric 1.21.11 profile.
 
 ## Good to know
 
