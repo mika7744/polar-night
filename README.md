@@ -1,0 +1,34 @@
+# Polar Night
+
+A small, fast PvP client for Minecraft 1.21.11: HUD, visuals, music and quality of life. No cheats.
+
+This page only holds the downloads.
+
+## Install
+
+1. Start the official Minecraft launcher once, then close it. You need your own Minecraft account.
+2. Get the newest launcher:
+   - **Windows:** [PolarNight-Windows.zip](https://github.com/mika7744/polar-night/releases/latest/download/PolarNight-Windows.zip)
+   - **Linux:** [PolarNight-Linux.tar.gz](https://github.com/mika7744/polar-night/releases/latest/download/PolarNight-Linux.tar.gz)
+3. Unpack the whole folder and start **Polar Night** (Linux: `bin/Polar Night`).
+4. Press **Play**, then start the profile "Polar Night" in the Minecraft launcher.
+
+Windows may warn that it does not know the program. It has no paid certificate.
+
+In the game, **Right Shift** opens the menu.
+
+## Good to know
+
+- New versions of the client come by themselves when you press Play. Each one is signed, and Settings can go back to the one before.
+- It uses its own folder. Your other mods, worlds and profiles stay as they are.
+- The launcher never sees your login.
+- Some servers forbid some modules, for example freelook. Check the rules of your server.
+- Lyrics Display is off at first. When it is on, it sends the title, artist, album and length of your song to lrclib.net.
+
+## Other people's work inside
+
+The [Inter](https://github.com/rsms/inter) font (OFL 1.1), [night-config](https://github.com/TheElectronWill/night-config) (LGPL 3.0), [Gson](https://github.com/google/gson) and [Error Prone annotations](https://github.com/google/error-prone) (Apache 2.0), and in the launcher a [Java runtime](https://adoptium.net) (GPL 2 with Classpath Exception, texts in the `legal` folder).
+
+Fabric, Fabric API, Sodium and Simple Voice Chat are not included. The launcher gets them from their own authors.
+
+Polar Night is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
