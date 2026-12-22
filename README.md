@@ -23,6 +23,8 @@ In the game, **Right Shift** opens the menu.
 - It uses its own folder. Your other mods, worlds and profiles stay as they are.
 - The launcher never sees your login.
 - Some servers forbid some modules, for example freelook. Check the rules of your server.
+- At the start the game looks on this page if a newer version is out. It sends nothing about you. Settings can turn it off.
+- While you play, your Discord profile shows Polar Night. To hide it, turn off activity sharing in Discord's own settings.
 - Lyrics Display is off at first. When it is on, it sends the title, artist, album and length of your song to lrclib.net.
 
 ## Other people's work inside
