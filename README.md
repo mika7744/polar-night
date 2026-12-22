@@ -1,6 +1,6 @@
 # Polar Night
 
-A small, fast PvP client for Minecraft 1.21.11 and 26.2: HUD, visuals, music and quality of life. No cheats.
+A small, fast PvP client for Minecraft 1.21.11, 26.2 and 26.3 (beta): HUD, visuals, music and quality of life. No cheats.
 
 This page only holds the downloads.
 
@@ -29,14 +29,21 @@ In the game, **Right Shift** opens the menu.
 
 **Without the launcher** (for example in the Modrinth app): put `polarnight-<version>.jar` from the [newest release](https://github.com/mika7744/polar-night/releases/latest) and Fabric API into the mods folder of a Fabric 1.21.11 profile.
 
-## Minecraft 26.2
+## Minecraft 26.2 and 26.3
 
-The install guide above is for 1.21.11. For 26.2 there is a second launcher for Windows:
+The install guide above is for 1.21.11. The newer ones have their own downloads:
 
-- **Windows:** [PolarNight-26.2-Windows.zip](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/PolarNight-26.2-Windows.zip). Unpack it, start **Polar Night**, press **Play**, then start the profile "Polar Night 26.2" in the Minecraft launcher.
-- **Without the launcher, and on Linux:** put [polarnight-0.4.2+26.2.jar](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/polarnight-0.4.2+26.2.jar) and [Fabric API](https://modrinth.com/mod/fabric-api) into the mods folder of a Fabric 26.2 profile.
+| Minecraft | Launcher for Windows | Only the mod |
+| --- | --- | --- |
+| **26.2** | [PolarNight-26.2-Windows.zip](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/PolarNight-26.2-Windows.zip) | [polarnight-0.4.2+26.2.jar](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/polarnight-0.4.2+26.2.jar) |
+| **26.3 (beta)** | [PolarNight-26.3-Windows.zip](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.3/PolarNight-26.3-Windows.zip) | [polarnight-0.4.2+26.3.jar](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.3/polarnight-0.4.2+26.3.jar) |
 
-It has its own folder, so your 1.21.11 worlds stay as they are. The 26.2 version does not update by itself, look here for a new one.
+- **Launcher:** unpack it, start **Polar Night**, press **Play**, then start the profile "Polar Night 26.2" or "Polar Night 26.3" in the Minecraft launcher.
+- **Only the mod, also for Linux:** put it and [Fabric API](https://modrinth.com/mod/fabric-api) into the mods folder of a Fabric profile for that Minecraft version.
+
+Each one has its own folder, so your older worlds stay as they are. They do not update by themselves, look here for a new one.
+
+The 26.3 version was tested only on Linux without a real graphics card, so its speed is not measured. With some NVIDIA drivers Minecraft 26.3 crashes at the start, also without any mod. Then use 26.2.
 
 ## Good to know
 
