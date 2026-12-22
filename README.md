@@ -1,6 +1,6 @@
 # Polar Night
 
-A small, fast PvP client for Minecraft 1.21.11: HUD, visuals, music and quality of life. No cheats.
+A small, fast PvP client for Minecraft 1.21.11 and 26.2: HUD, visuals, music and quality of life. No cheats.
 
 This page only holds the downloads.
 
@@ -11,7 +11,7 @@ This page only holds the downloads.
 - **Your own crosshair:** draw one for normal and one for when you look at a target.
 - **Hitboxes and nametags:** your own colours, lines and animations. Only you see them.
 - **Team and enemy lists:** an outline in your colour, only while you can really see the player.
-- **Visuals and music:** zoom, motion blur, weather, aurora, the song you are playing and optional lyrics.
+- **Visuals and music:** see-through players with outline and glint, zoom, motion blur, weather, aurora, the song you are playing and optional lyrics.
 - **Profiles:** save your setup and share it as a file.
 
 ## Install
@@ -29,9 +29,18 @@ In the game, **Right Shift** opens the menu.
 
 **Without the launcher** (for example in the Modrinth app): put `polarnight-<version>.jar` from the [newest release](https://github.com/mika7744/polar-night/releases/latest) and Fabric API into the mods folder of a Fabric 1.21.11 profile.
 
+## Minecraft 26.2
+
+The install guide above is for 1.21.11. For 26.2 there is a second launcher for Windows:
+
+- **Windows:** [PolarNight-26.2-Windows.zip](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/PolarNight-26.2-Windows.zip). Unpack it, start **Polar Night**, press **Play**, then start the profile "Polar Night 26.2" in the Minecraft launcher.
+- **Without the launcher, and on Linux:** put [polarnight-0.4.2+26.2.jar](https://github.com/mika7744/polar-night/releases/download/v0.4.2-mc26.2/polarnight-0.4.2+26.2.jar) and [Fabric API](https://modrinth.com/mod/fabric-api) into the mods folder of a Fabric 26.2 profile.
+
+It has its own folder, so your 1.21.11 worlds stay as they are. The 26.2 version does not update by itself, look here for a new one.
+
 ## Good to know
 
-- New versions of the client come by themselves when you press Play. Each one is signed, and Settings can go back to the one before.
+- New versions of the 1.21.11 client come by themselves when you press Play. Each one is signed, and Settings can go back to the one before.
 - It uses its own folder. Your other mods, worlds and profiles stay as they are.
 - The launcher never sees your login.
 - Some servers forbid some modules, for example freelook. Check the rules of your server.
